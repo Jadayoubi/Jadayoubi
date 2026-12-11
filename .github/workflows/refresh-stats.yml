@@ -15,7 +15,7 @@ jobs:
       # A personal access token that can read ALL your repositories (private included).
       # Classic token: scope `repo`. Fine-grained: all repositories, Contents + Metadata read.
       # Without it the job exits early so it never overwrites the banner with public-only numbers.
-      GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+      GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.CLAUDE }}
     steps:
       - uses: actions/checkout@v4
 
