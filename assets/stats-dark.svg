@@ -20,36 +20,36 @@
 <rect x="0.5" y="0.5" width="899" height="311" rx="12" fill="#0d1117" stroke="#30363d"/>
 <rect x="28" y="28" width="42" height="3" rx="1.5" fill="url(#acc)"/>
 <text x="28" y="50" class="title">BY THE NUMBERS</text>
-<text x="872" y="50" text-anchor="end" class="meta">every repo, private included · updated 2026-09-23</text>
-<text x="28" y="112" class="num">50</text>
+<text x="872" y="50" text-anchor="end" class="meta">every repo, private included · updated 2026-12-11</text>
+<text x="28" y="112" class="num">54</text>
 <text x="28" y="134" class="lbl">REPOSITORIES</text>
-<text x="239" y="112" class="num">1,427</text>
+<text x="239" y="112" class="num">1,684</text>
 <text x="239" y="134" class="lbl">COMMITS</text>
-<text x="450" y="112" class="num">31</text>
+<text x="450" y="112" class="num">36</text>
 <text x="450" y="134" class="lbl">LIVE DEPLOYMENTS</text>
 <text x="661" y="112" class="num">2022</text>
 <text x="661" y="134" class="lbl">ON GITHUB SINCE</text>
 <text x="28" y="170" class="sec">Languages</text>
 <g clip-path="url(#bar)">
-<rect class="grow" style="animation-delay:300ms" x="28.0" y="182" width="356.8" height="10" fill="#f1e05a"/>
-<rect class="grow" style="animation-delay:360ms" x="384.8" y="182" width="168.5" height="10" fill="#3178c6"/>
-<rect class="grow" style="animation-delay:420ms" x="553.3" y="182" width="160.2" height="10" fill="#e34c26"/>
-<rect class="grow" style="animation-delay:480ms" x="713.6" y="182" width="134.6" height="10" fill="#663399"/>
-<rect class="grow" style="animation-delay:540ms" x="848.2" y="182" width="16.9" height="10" fill="#c6538c"/>
-<rect class="grow" style="animation-delay:600ms" x="865.1" y="182" width="6.9" height="10" fill="#484f58"/>
+<rect class="grow" style="animation-delay:300ms" x="28.0" y="182" width="377.5" height="10" fill="#f1e05a"/>
+<rect class="grow" style="animation-delay:360ms" x="405.5" y="182" width="170.1" height="10" fill="#3178c6"/>
+<rect class="grow" style="animation-delay:420ms" x="575.5" y="182" width="129.3" height="10" fill="#e34c26"/>
+<rect class="grow" style="animation-delay:480ms" x="704.8" y="182" width="126.0" height="10" fill="#663399"/>
+<rect class="grow" style="animation-delay:540ms" x="830.8" y="182" width="22.2" height="10" fill="#3572A5"/>
+<rect class="grow" style="animation-delay:600ms" x="853.0" y="182" width="19.0" height="10" fill="#484f58"/>
 </g>
 <circle cx="33" cy="209" r="5" fill="#f1e05a"/>
-<text x="43" y="213" class="leg">JavaScript 42%</text>
+<text x="43" y="213" class="leg">JavaScript 45%</text>
 <circle cx="158.39999999999998" cy="209" r="5" fill="#3178c6"/>
 <text x="168.39999999999998" y="213" class="leg">TypeScript 20%</text>
 <circle cx="283.79999999999995" cy="209" r="5" fill="#e34c26"/>
-<text x="293.79999999999995" y="213" class="leg">HTML 19%</text>
+<text x="293.79999999999995" y="213" class="leg">HTML 15%</text>
 <circle cx="369.59999999999997" cy="209" r="5" fill="#663399"/>
-<text x="379.59999999999997" y="213" class="leg">CSS 16%</text>
-<circle cx="448.79999999999995" cy="209" r="5" fill="#c6538c"/>
-<text x="458.79999999999995" y="213" class="leg">SCSS 2%</text>
-<circle cx="528.0" cy="209" r="5" fill="#484f58"/>
-<text x="538.0" y="213" class="leg">Other 1%</text>
+<text x="379.59999999999997" y="213" class="leg">CSS 15%</text>
+<circle cx="448.79999999999995" cy="209" r="5" fill="#3572A5"/>
+<text x="458.79999999999995" y="213" class="leg">Python 3%</text>
+<circle cx="541.1999999999999" cy="209" r="5" fill="#484f58"/>
+<text x="551.1999999999999" y="213" class="leg">Other 2%</text>
 <text x="28" y="249" class="sec">Commits per year</text>
 <text x="28" y="277" class="yr">2023</text>
 <rect class="grow" style="animation-delay:500ms" x="68" y="267" width="6.0" height="12" rx="6" fill="url(#acc)"/>
@@ -61,6 +61,6 @@
 <rect class="grow" style="animation-delay:700ms" x="499" y="267" width="60.3" height="12" rx="6" fill="url(#acc)"/>
 <text x="567" y="277" class="val">436</text>
 <text x="674" y="277" class="yr">2026</text>
-<rect class="grow" style="animation-delay:800ms" x="714" y="267" width="25.9" height="12" rx="6" fill="url(#acc)"/>
-<text x="748" y="277" class="val">187</text>
+<rect class="grow" style="animation-delay:800ms" x="714" y="267" width="61.4" height="12" rx="6" fill="url(#acc)"/>
+<text x="784" y="277" class="val">444</text>
 </svg>
