@@ -23,7 +23,7 @@
 <text x="872" y="50" text-anchor="end" class="meta">every repo, private included · updated 2026-12-11</text>
 <text x="28" y="112" class="num">54</text>
 <text x="28" y="134" class="lbl">REPOSITORIES</text>
-<text x="239" y="112" class="num">1,684</text>
+<text x="239" y="112" class="num">1,686</text>
 <text x="239" y="134" class="lbl">COMMITS</text>
 <text x="450" y="112" class="num">36</text>
 <text x="450" y="134" class="lbl">LIVE DEPLOYMENTS</text>
@@ -61,6 +61,6 @@
 <rect class="grow" style="animation-delay:700ms" x="499" y="267" width="60.3" height="12" rx="6" fill="url(#acc)"/>
 <text x="567" y="277" class="val">436</text>
 <text x="674" y="277" class="yr">2026</text>
-<rect class="grow" style="animation-delay:800ms" x="714" y="267" width="61.4" height="12" rx="6" fill="url(#acc)"/>
-<text x="784" y="277" class="val">444</text>
+<rect class="grow" style="animation-delay:800ms" x="714" y="267" width="61.7" height="12" rx="6" fill="url(#acc)"/>
+<text x="784" y="277" class="val">446</text>
 </svg>
